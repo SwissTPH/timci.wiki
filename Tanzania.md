@@ -1,1 +1,1 @@
-Tanzania
+Tanzania specific page
