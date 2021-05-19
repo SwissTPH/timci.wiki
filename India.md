@@ -1,1 +1,1 @@
-This Wiki page describes elements that are specific for India.
+This Wiki page describes elements that are specific for the TIMCI project in India.
