@@ -1,1 +1,1 @@
-Tanzania specific page
+This Wiki page describes elements that are specific for Tanzania.
