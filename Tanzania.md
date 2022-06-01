@@ -2,7 +2,7 @@ This Wiki page describes elements that are specific for the TIMCI project in Tan
 
 # Pilot code
 
-```{R}
+```R
 library(timci)
 library(readxl)
 library(dplyr)
