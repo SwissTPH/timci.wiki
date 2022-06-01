@@ -84,7 +84,7 @@ timci::send_email("pilot",
 
 ## Database cleaning, export and report generation
 
-```{R}
+```R
 gc() # Garbage collection
 
 library(timci)
