@@ -1,3 +1,10 @@
+## Add a dependency in the namespace of a package
+
+```R
+library(usethis)
+usethis::use_package("dplyr")
+```
+
 ## How to get LaTeX symbols in tables 
 
 ```R
