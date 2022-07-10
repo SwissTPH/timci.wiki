@@ -21,3 +21,11 @@ pack <- "timci"
 path <- find.package(pack)
 system(paste(shQuote(file.path(R.home("bin"), "R")),"CMD", "Rd2pdf", shQuote(path)))
 ```
+
+## Use Rmarkdown in a modular way
+
+### Render Rmarkdown by passing different parameters
+
+### Use eval conditions
+
+### Use child Rmarkdown documents
