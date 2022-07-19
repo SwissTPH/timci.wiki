@@ -51,3 +51,16 @@ def backup(central_url, session_token, passphrase):
 ## Procedures related to Clinical Decision Support Algorithm (CDSA) data
 
 ### CDSA data sharing
+
+#### Before sharing
+
+1. Check that the table `patient.csv` does not contain any personally identifiable information:
+
+    * first name
+    * last name
+    * middle name
+    * date of birth
+
+#### How to share
+
+To be completed
