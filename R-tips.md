@@ -1,5 +1,7 @@
 ## Add a dependency in the namespace of a package
 
+See [stackoverflow post](https://stackoverflow.com/questions/70098615/how-to-properly-include-dependencies-in-the-description-file-of-r-package)
+
 ```R
 library(usethis)
 usethis::use_package("dplyr")
