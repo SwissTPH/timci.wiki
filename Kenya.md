@@ -2,7 +2,7 @@ This Wiki page describes elements that are specific for the TIMCI project in Ken
 
 # Lock
 
-```{r}
+```R
 gc() # Garbage collection
 
 library(timci)
