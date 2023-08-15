@@ -1,4 +1,12 @@
-## Add a dependency in the namespace of a package
+## RStudio
+
+### Find in Files window
+
+Ctrl + Shift + F to call the Find in Files window. It allows you to search through files in a directory that you can specify (even outside the project). You can jump between elements you found by double-clicking them in the Find in Files window which opens next to the console.
+
+## Packages
+
+### Add a dependency in the namespace of a package
 
 See [stackoverflow post](https://stackoverflow.com/questions/70098615/how-to-properly-include-dependencies-in-the-description-file-of-r-package)
 
